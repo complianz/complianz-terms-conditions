@@ -172,10 +172,8 @@ if ( ! class_exists( 'cmplz_tc_wizard' ) ) {
 		/**
 		 * Initialises wizard state for a given document page.
 		 *
-		 * Calculates the last section for the current step, resolves the admin
-		 * page URL, and, when a `post_id` query parameter is present, copies all
-		 * field values from that post's meta into the wizard option store so the
-		 * user is editing an existing document rather than starting from scratch.
+		 * Calculates the last section for the current step and resolves the
+		 * admin page URL.
 		 *
 		 * @since  1.0.0
 		 * @access public
@@ -186,26 +184,6 @@ if ( ! class_exists( 'cmplz_tc_wizard' ) ) {
 		public function initialize( $page ) {
 			$this->last_section = $this->last_section( $page, $this->step() );
 			$this->page_url     = cmplz_tc_settings_page();
-
-			// if a post id was passed, we copy the contents of that page to the wizard settings.
-			if ( isset( $_GET['post_id'] ) ) { // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Reading post_id from URL for display purposes only; no state change occurs here.
-				$post_id = intval( $_GET['post_id'] ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- Reading post_id from URL for display purposes only; no state change occurs here.
-
-				// get all fields for this page.
-				$fields = COMPLIANZ_TC::$config->fields( $page );
-				foreach ( $fields as $fieldname => $field ) {
-					$fieldvalue = get_post_meta( $post_id, $fieldname, true );
-					if ( $fieldvalue ) {
-						// Save single or multiple-value fields appropriately.
-						if ( ! COMPLIANZ_TC::$field->is_multiple_field( $fieldname ) ) {
-							COMPLIANZ_TC::$field->save_field( $fieldname, $fieldvalue );
-						} else {
-							$field[ $fieldname ] = $fieldvalue;
-							COMPLIANZ_TC::$field->save_multiple( $field );
-						}
-					}
-				}
-			}
 		}
 
 		/**
