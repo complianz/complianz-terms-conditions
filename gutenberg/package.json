@@ -12,9 +12,5 @@
   "license": "GPL-2.0-only",
   "devDependencies": {
     "@wordpress/scripts": "^31.6.0"
-  },
-  "dependencies": {
-    "@wordpress/icons": "^11.8.0",
-    "react-native-html-parser": "^0.1.0"
   }
 }
