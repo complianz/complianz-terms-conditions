@@ -25,6 +25,7 @@
   },
   "homepage": "https://github.com/complianz/complianz-terms-conditions#readme",
   "devDependencies": {
+    "gulp": "^5.0.1",
     "gulp-autoprefixer": "^10.0.0",
     "gulp-cli": "^3.1.0",
     "gulp-concat": "^2.6.1",
@@ -33,11 +34,7 @@
     "gulp-minify": "^3.1.0",
     "gulp-uglify": "^3.0.2",
     "gulp-uglifycss": "^1.1.0",
+    "less": "^4.9.1",
     "merge-stream": "^2.0.0"
-  },
-  "dependencies": {
-    "gulp": "^5.0.1",
-    "gulp-run": "^1.7.1",
-    "less": "^4.5.1"
   }
 }
