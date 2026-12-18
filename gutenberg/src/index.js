@@ -77,7 +77,7 @@ const selectDocument = ( { attributes, setAttributes } ) => {
 	// Show static preview image in the block inserter.
 	if ( attributes.preview ) {
 		return (
-			<img alt="preview" src={ complianztc.cmplz_tc_preview } />
+			<img alt="preview" src={ complianz_tc.cmplz_tc_preview } />
 		);
 	}
 
