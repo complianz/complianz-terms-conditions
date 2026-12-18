@@ -88,7 +88,7 @@ jQuery(document).ready(function ($) {
 
     //validation of checkboxes
     cmplz_validate_checkboxes();
-    $(':checkbox').change(cmplz_validate_checkboxes);
+    $(':checkbox').on('change', cmplz_validate_checkboxes);
 
     function cmplz_validate_checkboxes() {
         $('.cmplz-validate-multicheckbox').each(function (i) {
