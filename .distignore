@@ -1,0 +1,51 @@
+# Version control / CI
+/.git
+/.github
+/.gitignore
+/.gitlab-ci.yml
+/.distignore
+
+# Editors, OS, AI tooling
+.DS_Store
+/.idea
+/.vscode
+/.claude
+/.claude-working
+
+# Executables
+*.phar
+
+# PHP tooling
+/vendor
+/bin
+/tests
+/composer.json
+/composer.lock
+/assets/composer.json
+/assets/composer.lock
+/phpcs.xml
+/phpcs.xml.dist
+/.phpcs.xml.dist
+/phpcs-security.xml
+/phpunit.xml
+/phpunit.xml.dist
+/.phpunit.result.cache
+/.phpunit.cache
+/phpstan.neon
+/phpstan-bootstrap.php
+
+# JS / asset tooling
+/node_modules
+/package.json
+/package-lock.json
+/gulpfile.mjs
+/prepros.config
+/gutenberg/src
+/gutenberg/node_modules
+/gutenberg/package.json
+/gutenberg/package-lock.json
+
+# Repo docs
+/README.md
+/security.md
+/loco.xml
