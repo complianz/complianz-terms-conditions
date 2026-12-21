@@ -763,6 +763,18 @@
     }
   }
 
+  // All WP versions use 40px inputs on small screens.
+  @media screen and (max-width: 782px) {
+    input[type="text"].validation,
+    input[type="email"].validation,
+    input[type="text"].cmplz-valid-page,
+    input[type="text"].cmplz-deleted-page {
+      ~ .cmplz-icon {
+        margin-top: -29px;
+      }
+    }
+  }
+
   textarea.validation {
     &:invalid ~ .cmplz-icon,
     &:valid ~ .cmplz-icon {
