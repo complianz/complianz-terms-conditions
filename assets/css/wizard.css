@@ -745,7 +745,7 @@
   display: block;
   position: absolute;
   padding-left: 7px;
-  margin-top: -29px;
+  margin-top: -25px;
   z-index: 1;
 }
 .cmplz-terms-conditions textarea.validation ~ .cmplz-icon svg,
@@ -760,6 +760,16 @@
 .cmplz-settings input[type="text"].cmplz-deleted-page ~ .cmplz-icon svg {
   width: 15px;
   height: 15px;
+}
+body:not([class*="branch-5"]):not([class*="branch-6"]) .cmplz-terms-conditions input[type="text"].validation ~ .cmplz-icon,
+body:not([class*="branch-5"]):not([class*="branch-6"]) .cmplz-settings input[type="text"].validation ~ .cmplz-icon,
+body:not([class*="branch-5"]):not([class*="branch-6"]) .cmplz-terms-conditions input[type="email"].validation ~ .cmplz-icon,
+body:not([class*="branch-5"]):not([class*="branch-6"]) .cmplz-settings input[type="email"].validation ~ .cmplz-icon,
+body:not([class*="branch-5"]):not([class*="branch-6"]) .cmplz-terms-conditions input[type="text"].cmplz-valid-page ~ .cmplz-icon,
+body:not([class*="branch-5"]):not([class*="branch-6"]) .cmplz-settings input[type="text"].cmplz-valid-page ~ .cmplz-icon,
+body:not([class*="branch-5"]):not([class*="branch-6"]) .cmplz-terms-conditions input[type="text"].cmplz-deleted-page ~ .cmplz-icon,
+body:not([class*="branch-5"]):not([class*="branch-6"]) .cmplz-settings input[type="text"].cmplz-deleted-page ~ .cmplz-icon {
+  margin-top: -29px;
 }
 .cmplz-terms-conditions textarea.validation:invalid ~ .cmplz-icon,
 .cmplz-settings textarea.validation:invalid ~ .cmplz-icon,

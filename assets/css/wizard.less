@@ -742,11 +742,23 @@
       display: block;
       position: absolute;
       padding-left: 7px;
-      margin-top: -29px;
+      margin-top: -25px;
       z-index: 1;
       svg {
         width: 15px;
         height: 15px;
+      }
+    }
+  }
+
+  // WP 7.0+ inputs are 40px tall instead of 30px.
+  body:not([class*="branch-5"]):not([class*="branch-6"]) & {
+    input[type="text"].validation,
+    input[type="email"].validation,
+    input[type="text"].cmplz-valid-page,
+    input[type="text"].cmplz-deleted-page {
+      ~ .cmplz-icon {
+        margin-top: -29px;
       }
     }
   }
