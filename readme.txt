@@ -1,11 +1,11 @@
 === Complianz - Terms and Conditions ===
-Contributors: RogierLankhorst, aahulsebos, leonwimmenhoeve, paapst, gdom3
+Contributors: RogierLankhorst, aahulsebos, leonwimmenhoeve, paapst, gdom3, fesarlo42
 Tags: terms, conditions, webshop, legal, terms and conditions
-Requires at least: 5.0
+Requires at least: 5.7
 License: GPL3
 Requires PHP: 7.4
-Tested up to: 7.1
-Stable tag: 1.4.1
+Tested up to: 7.2
+Stable tag: 1.4.2
 
 Configure your own Terms and Conditions specific to your service or webshop.
 
@@ -46,6 +46,12 @@ The Terms & Conditions have their own [CSS classes](https://complianz.io/styling
 Terms and Conditions, on the web, also known as Terms of Service or Terms of Use, is an agreement explaining the terms, rules, and guidelines to which a user must agree before entering a contractual relationship with the website owner.
 
 == Change log ==
+= 1.4.2 =
+* December 21st, 2026
+* Security: Stopped the setup wizard from importing post meta based on a GET post ID.
+* Fix: Block inserter preview no longer references an undefined complianztc global.
+* Fix: Replaced a deprecated jQuery .change() shorthand in the admin script.
+
 = 1.4.1 =
 * September 16th, 2026
 * Fix: repaired malformed placeholders in community translations (e.g. Czech) that could trigger a fatal error on PHP 8; a damaged translation now degrades gracefully instead of crashing the site.
